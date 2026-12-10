@@ -47,18 +47,19 @@
                     <span class="text-xs font-bold text-yellow-400 tracking-widest uppercase">CRBV</span> 
                 </div> 
             </div> 
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold"> 
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-semibold"> 
                 <a href="#idea" class="hover:text-yellow-400 transition-colors">La Idea</a> 
                 <a href="#participan" class="hover:text-yellow-400 transition-colors">Quiénes Participan</a> 
-                <a href="#equipos" class="hover:text-yellow-400 transition-colors">Equipos</a> 
+                <a href="#equipos" class="hover:text-yellow-400 transition-colors">Cómo Funciona</a> 
+                <a href="#lista-equipos" class="hover:text-yellow-400 transition-colors">Los Equipos</a> 
                 <a href="#entradas" class="hover:text-yellow-400 transition-colors">Entradas</a> 
                 <a href="#juegos" class="hover:text-yellow-400 transition-colors">Juegos</a> 
                 <a href="#cronograma" class="hover:text-yellow-400 transition-colors">Cronograma</a> 
             </nav> 
             <div> 
-                <a href="#inscripcion" class="bg-yellow-400 hover:bg-yellow-300 text-crbvBlue font-bold px-5 py-2.5 rounded-full text-sm shadow-md transition-all inline-flex items-center space-x-2"> 
-                    <i class="fa-solid fa-pen-to-square"></i> 
-                    <span>Inscribirme</span> 
+                <a href="#lista-equipos" class="bg-yellow-400 hover:bg-yellow-300 text-crbvBlue font-bold px-5 py-2.5 rounded-full text-sm shadow-md transition-all inline-flex items-center space-x-2"> 
+                    <i class="fa-solid fa-users"></i> 
+                    <span>Mirá los equipos</span> 
                 </a> 
             </div> 
         </div> 
@@ -80,13 +81,13 @@
                 "Un día de todo el club, compartiendo" 
             </p> 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4"> 
-                <a href="#inscripcion" class="w-full sm:w-auto bg-yellow-400 hover:bg-yellow-300 text-crbvBlue font-extrabold text-lg px-8 py-4 rounded-full shadow-xl transition-all transform hover:scale-105 inline-flex items-center justify-center space-x-3"> 
-                    <i class="fa-solid fa-pen-to-square"></i> 
-                    <span>Anotate Acá</span> 
+                <a href="#lista-equipos" class="w-full sm:w-auto bg-yellow-400 hover:bg-yellow-300 text-crbvBlue font-extrabold text-lg px-8 py-4 rounded-full shadow-xl transition-all transform hover:scale-105 inline-flex items-center justify-center space-x-3"> 
+                    <i class="fa-solid fa-users"></i> 
+                    <span>Mirá los equipos</span> 
                 </a> 
-                <a href="#idea" class="w-full sm:w-auto bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-white font-semibold text-lg px-8 py-4 rounded-full transition-all inline-flex items-center justify-center space-x-2"> 
-                    <span>Conocer más</span> 
-                    <i class="fa-solid fa-arrow-down text-yellow-400"></i> 
+                <a href="#inscripcion" class="w-full sm:w-auto bg-slate-800/80 hover:bg-slate-800 border border-slate-700 text-white font-semibold text-lg px-8 py-4 rounded-full transition-all inline-flex items-center justify-center space-x-2"> 
+                    <span>Anotarme</span> 
+                    <i class="fa-solid fa-pen-to-square text-yellow-400"></i> 
                 </a> 
             </div> 
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-12 max-w-2xl mx-auto text-center border-t border-slate-800"> 
@@ -220,17 +221,425 @@
                     1 jugador + 1 jugadora de planteles superiores por cada equipo. Son la cara visible: alientan, integran y contagian el espíritu deportivo. 
                 </p> 
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4"> 
-                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800 font-bold text-yellow-400">Equipo 1</div> 
-                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800 font-bold text-yellow-400">Equipo 2</div> 
-                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800 font-bold text-yellow-400">Equipo 3</div> 
-                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800 font-bold text-yellow-400">Equipo 4</div> 
+                    <div class="bg-blue-600/30 p-4 rounded-xl border border-blue-400/60 font-bold text-blue-200">Equipo 1 • Azul</div> 
+                    <div class="bg-yellow-400/20 p-4 rounded-xl border border-yellow-400/70 font-bold text-yellow-300">Equipo 2 • Amarillo</div> 
+                    <div class="bg-white/15 p-4 rounded-xl border border-white/60 font-bold text-white">Equipo 3 • Blanco</div> 
+                    <div class="bg-red-600/30 p-4 rounded-xl border border-red-400/60 font-bold text-red-200">Equipo 4 • Rojo</div> 
+                </div> 
+            </div> 
+        </div> 
+    </section> 
+
+    <!-- Equipos Armados y Capitanes --> 
+    <section id="lista-equipos" class="py-20 bg-slate-900 px-4 border-t border-slate-800"> 
+        <div class="max-w-7xl mx-auto"> 
+            <div class="text-center max-w-3xl mx-auto mb-12"> 
+                <span class="text-yellow-400 text-sm font-bold uppercase tracking-widest block mb-2">Conformación Oficial</span> 
+                <h2 class="text-3xl sm:text-5xl font-black text-white uppercase">Mirá los Equipos</h2> 
+                <div class="w-20 h-1.5 bg-yellow-400 mx-auto mt-4 rounded-full"></div> 
+                <p class="text-slate-300 mt-4 text-lg font-semibold"> 
+                    <i class="fa-solid fa-shirt text-yellow-400 mr-2"></i>¡Traé una remera de tu color! 
+                </p> 
+            </div> 
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8"> 
+                <!-- EQUIPO 1 - AZUL --> 
+                <div class="bg-slate-950 rounded-3xl p-6 sm:p-8 border-2 border-blue-500 shadow-xl flex flex-col"> 
+                    <div class="flex items-center justify-between border-b border-blue-500/40 pb-4 mb-5"> 
+                        <div class="flex items-center space-x-3">
+                            <span class="w-4 h-4 rounded-full bg-blue-500 inline-block"></span>
+                            <h3 class="text-2xl font-black text-blue-400 uppercase">Equipo 1 • Azul</h3> 
+                        </div>
+                        <span class="text-xs font-bold bg-blue-500/20 text-blue-200 border border-blue-400/40 px-3 py-1 rounded-full">64 integrantes</span> 
+                    </div> 
+
+                    <!-- Capitanes arriba de todo --> 
+                    <div class="bg-blue-950/80 border border-blue-400/50 rounded-2xl p-4 mb-6"> 
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-blue-300 mb-3 flex items-center space-x-2"> 
+                            <i class="fa-solid fa-crown text-yellow-400"></i> 
+                            <span>Capitanes del Equipo</span> 
+                        </div> 
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"> 
+                            <div class="bg-yellow-400/20 border border-yellow-400/60 rounded-xl p-3"> 
+                                <span class="block text-[11px] uppercase font-bold text-yellow-300">Capitana</span> 
+                                <span class="font-extrabold text-white text-sm">Constanza Garay</span> 
+                            </div> 
+                            <div class="bg-red-600/25 border border-red-400/60 rounded-xl p-3"> 
+                                <span class="block text-[11px] uppercase font-bold text-red-300">Capitán</span> 
+                                <span class="font-extrabold text-white text-sm">Berko</span> 
+                            </div> 
+                        </div> 
+                    </div> 
+
+                    <!-- Integrantes --> 
+                    <div class="text-xs font-bold uppercase tracking-wider text-blue-300/80 mb-3">Integrantes</div> 
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 text-sm text-slate-200"> 
+                        <li>Mercedes Calvente</li> 
+                        <li>Verónica Richards</li> 
+                        <li>Guadalupe Calvente</li> 
+                        <li>Manuela Burgos</li> 
+                        <li>Joaquín Burgos</li> 
+                        <li>Candelaria</li> 
+                        <li>Faustina Calvente</li> 
+                        <li>Felipe Calvente</li> 
+                        <li>Estanislao Calvente</li> 
+                        <li>Fatima Calvente</li> 
+                        <li>Rosario Calvente</li> 
+                        <li>Facundo Calvente</li> 
+                        <li>Trinidad Calvente</li> 
+                        <li>Clavo CKX</li> 
+                        <li>Delfi Lorenzo</li> 
+                        <li>India Ckx</li> 
+                        <li>Manuel Lozano Oneto</li> 
+                        <li>Isabel Lozano Oneto</li> 
+                        <li>Dolores Oneto</li> 
+                        <li>Pedro Lozano</li> 
+                        <li>Sofia Lozano</li> 
+                        <li>Pedro Fassi</li> 
+                        <li>Leonardo Fassi</li> 
+                        <li>Baltazar Fassi</li> 
+                        <li>Benjamin Fassi</li> 
+                        <li>Tobias Soria Richards</li> 
+                        <li>Belisario Boccio Richards</li> 
+                        <li>Gloria Richards</li> 
+                        <li>Tomas Reznick</li> 
+                        <li>Agustina Reznick</li> 
+                        <li>Jacinta Ciminari</li> 
+                        <li>Francisca Ciminari</li> 
+                        <li>Pedro Urdapilleta</li> 
+                        <li>Wenceslao Urdapilleta</li> 
+                        <li>Clara Ferndez Gill</li> 
+                        <li>Benjamin Fernández Gill</li> 
+                        <li>Guadalupe Feraud</li> 
+                        <li>Pedro Rossi</li> 
+                        <li>Diego Torres Aguero</li> 
+                        <li>Caetano Derudi</li> 
+                        <li>Vicente Fresca</li> 
+                        <li>Lola Estruga</li> 
+                        <li>Francisco Bazzini</li> 
+                        <li>Olivia Camerlinckx</li> 
+                        <li>Martin Mendez</li> 
+                        <li>Juana Rodriguez Gilligan</li> 
+                        <li>Juan Sourrouille</li> 
+                        <li>Gonzalo Galli</li> 
+                        <li>Isidro Berro</li> 
+                        <li>Santiago</li> 
+                        <li>Delfina Spagnolo</li> 
+                        <li>Emilia Ramos Otero</li> 
+                        <li>Clara Astoul Bonorino</li> 
+                        <li>Milagros Juran Aguilar</li> 
+                        <li>Joaquin Goyenechea</li> 
+                        <li>Isabella Fassetta</li> 
+                        <li>Felipe Garcia Maradona</li> 
+                        <li class="font-bold text-yellow-300">Constanza Garay (Capitana)</li> 
+                        <li class="font-bold text-red-300">Berko (Capitán)</li> 
+                        <li>Benjamin Mendez</li> 
+                        <li>Pedro Spencer-Talbois</li> 
+                        <li>Conrado Friedenreich</li> 
+                        <li>Tomas castro feijoo</li> 
+                        <li>Guadalupe Garcia Acosta</li> 
+                    </ul> 
+                </div> 
+
+                <!-- EQUIPO 2 - AMARILLO --> 
+                <div class="bg-slate-950 rounded-3xl p-6 sm:p-8 border-2 border-yellow-400 shadow-xl flex flex-col"> 
+                    <div class="flex items-center justify-between border-b border-yellow-400/40 pb-4 mb-5"> 
+                        <div class="flex items-center space-x-3">
+                            <span class="w-4 h-4 rounded-full bg-yellow-400 inline-block"></span>
+                            <h3 class="text-2xl font-black text-yellow-400 uppercase">Equipo 2 • Amarillo</h3> 
+                        </div>
+                        <span class="text-xs font-bold bg-yellow-400/20 text-yellow-300 border border-yellow-400/40 px-3 py-1 rounded-full">64 integrantes</span> 
+                    </div> 
+
+                    <!-- Capitanes arriba de todo --> 
+                    <div class="bg-yellow-950/40 border border-yellow-400/50 rounded-2xl p-4 mb-6"> 
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-yellow-300 mb-3 flex items-center space-x-2"> 
+                            <i class="fa-solid fa-crown text-yellow-400"></i> 
+                            <span>Capitanes del Equipo</span> 
+                        </div> 
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"> 
+                            <div class="bg-yellow-400/20 border border-yellow-400/60 rounded-xl p-3"> 
+                                <span class="block text-[11px] uppercase font-bold text-yellow-300">Capitana</span> 
+                                <span class="font-extrabold text-white text-sm">Ortelli Paz</span> 
+                            </div> 
+                            <div class="bg-red-600/25 border border-red-400/60 rounded-xl p-3"> 
+                                <span class="block text-[11px] uppercase font-bold text-red-300">Capitán</span> 
+                                <span class="font-extrabold text-white text-sm">Joaquin Recalde</span> 
+                            </div> 
+                        </div> 
+                    </div> 
+
+                    <!-- Integrantes --> 
+                    <div class="text-xs font-bold uppercase tracking-wider text-yellow-300/80 mb-3">Integrantes</div> 
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 text-sm text-slate-200"> 
+                        <li>Ines Martínez Ferrario</li> 
+                        <li>Helena Freire</li> 
+                        <li>Alfonso Freire</li> 
+                        <li>Juana Freire</li> 
+                        <li>Junior Murgier</li> 
+                        <li>Luisa Mazzini</li> 
+                        <li>José Mazzini</li> 
+                        <li>Ramón Mazzini</li> 
+                        <li>Dominique Bleif</li> 
+                        <li>Tomas Bleif</li> 
+                        <li>Felicitas Mendez</li> 
+                        <li>Francisco Bleif</li> 
+                        <li>Valentín Bleif</li> 
+                        <li>Helena Bleif</li> 
+                        <li>Juan Cruz Villafane Molina</li> 
+                        <li>Helena Villafañe Molina</li> 
+                        <li>Baltazar Díaz de Vivar</li> 
+                        <li>Justo Díaz se Vivar</li> 
+                        <li>Díaz de Vivar Simon</li> 
+                        <li>Díaz de Vivar Hilario</li> 
+                        <li>Regina Laurita Salto</li> 
+                        <li>Silvina Mariel Salto</li> 
+                        <li>Gabriel Hernán Laurita</li> 
+                        <li>Inés Muzzio</li> 
+                        <li>Sofia Muzzio</li> 
+                        <li>Juani Muzzio</li> 
+                        <li>Ines Diehl</li> 
+                        <li>Ramon Diehl</li> 
+                        <li>Lucas Diehl</li> 
+                        <li>Carmela Rivarola</li> 
+                        <li>Juana Rivarola</li> 
+                        <li>Amparo Mendez</li> 
+                        <li>Nacho Mendez</li> 
+                        <li>Manu de los Reyes</li> 
+                        <li>Carolina de los Reyes</li> 
+                        <li>Felipe Saint Jean</li> 
+                        <li>Bautista Saint Jean</li> 
+                        <li>Negro Joseph</li> 
+                        <li>Lucas Gobet</li> 
+                        <li class="font-bold text-red-300">Joaquin Recalde (Capitán)</li> 
+                        <li>Julian Aguilar</li> 
+                        <li>Briana Bannon</li> 
+                        <li>Bautista Campos</li> 
+                        <li>Benjamin Rastelli</li> 
+                        <li>Sofia Rospide</li> 
+                        <li>Felicitas Rizzi</li> 
+                        <li>Josefina Limia</li> 
+                        <li>Felix Arnedo</li> 
+                        <li>Sol Crosetti</li> 
+                        <li>Eulogio Amadeo Lastra</li> 
+                        <li>Agustina Fernández Iannello</li> 
+                        <li>Segundo Barros</li> 
+                        <li>Mora Landivar</li> 
+                        <li>Manuel Torrella</li> 
+                        <li>Juan Ignacio Camerlinckx</li> 
+                        <li>Sol Caterina</li> 
+                        <li>Facundo Estrada</li> 
+                        <li>Facundo Calderotto</li> 
+                        <li>Manuel Sporleder</li> 
+                        <li>Juan Martín Sporleder</li> 
+                        <li class="font-bold text-yellow-300">Ortelli Paz (Capitana)</li> 
+                        <li>Emilia Flint</li> 
+                        <li>Mia Bannon</li> 
+                        <li>Elisa sanchez</li> 
+                    </ul> 
+                </div> 
+
+                <!-- EQUIPO 3 - BLANCO --> 
+                <div class="bg-slate-950 rounded-3xl p-6 sm:p-8 border-2 border-white shadow-xl flex flex-col"> 
+                    <div class="flex items-center justify-between border-b border-white/40 pb-4 mb-5"> 
+                        <div class="flex items-center space-x-3">
+                            <span class="w-4 h-4 rounded-full bg-white inline-block"></span>
+                            <h3 class="text-2xl font-black text-white uppercase">Equipo 3 • Blanco</h3> 
+                        </div>
+                        <span class="text-xs font-bold bg-white/15 text-white border border-white/40 px-3 py-1 rounded-full">65 integrantes</span> 
+                    </div> 
+
+                    <!-- Capitanes arriba de todo --> 
+                    <div class="bg-slate-900 border border-white/50 rounded-2xl p-4 mb-6"> 
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-white mb-3 flex items-center space-x-2"> 
+                            <i class="fa-solid fa-crown text-yellow-400"></i> 
+                            <span>Capitanes del Equipo</span> 
+                        </div> 
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"> 
+                            <div class="bg-yellow-400/20 border border-yellow-400/60 rounded-xl p-3"> 
+                                <span class="block text-[11px] uppercase font-bold text-yellow-300">Capitana</span> 
+                                <span class="font-extrabold text-white text-sm">Paz de la Torre</span> 
+                            </div> 
+                            <div class="bg-red-600/25 border border-red-400/60 rounded-xl p-3"> 
+                                <span class="block text-[11px] uppercase font-bold text-red-300">Capitán</span> 
+                                <span class="font-extrabold text-white text-sm">Rafael Santa Ana</span> 
+                            </div> 
+                        </div> 
+                    </div> 
+
+                    <!-- Integrantes --> 
+                    <div class="text-xs font-bold uppercase tracking-wider text-white/80 mb-3">Integrantes</div> 
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 text-sm text-slate-200"> 
+                        <li>Milagros de la Torre</li> 
+                        <li class="font-bold text-yellow-300">Paz de la Torre (Capitana)</li> 
+                        <li>Santiago de la Torre</li> 
+                        <li>Esteban de la Torre</li> 
+                        <li>Marcos de la Torre</li> 
+                        <li>Juan Pablo de la Torre</li> 
+                        <li>Ines de la Torre</li> 
+                        <li>Lucas de la Torre</li> 
+                        <li>Pilar Santa Ana</li> 
+                        <li>Lucas Santa Ana</li> 
+                        <li class="font-bold text-red-300">Rafael Santa Ana (Capitán)</li> 
+                        <li>Ramiro Santa Ana</li> 
+                        <li>Belu Santa Ana</li> 
+                        <li>Agustin Duarte</li> 
+                        <li>Florencia Ferrero</li> 
+                        <li>Juan Duarte</li> 
+                        <li>Facundo Duarte</li> 
+                        <li>Vicente Duarte</li> 
+                        <li>Tomás Guillot</li> 
+                        <li>Belén Zacarías</li> 
+                        <li>Olivia Guillot</li> 
+                        <li>Justina Guillot</li> 
+                        <li>Beltru Recio</li> 
+                        <li>Juana Recio</li> 
+                        <li>Simón Gallardo</li> 
+                        <li>Amparo Gallardo</li> 
+                        <li>Monse Barla</li> 
+                        <li>Ramiro Barla</li> 
+                        <li>Cruz Barla</li> 
+                        <li>Francisco Barla</li> 
+                        <li>Tomi Barbaccia</li> 
+                        <li>Kande Tamargo</li> 
+                        <li>Sofia Cabanillas</li> 
+                        <li>Delfina Cabanillas</li> 
+                        <li>Faustina Pasquale</li> 
+                        <li>Francesca Pasquale</li> 
+                        <li>Emilia Tagle</li> 
+                        <li>Andrea Gobbo</li> 
+                        <li>Simón Guerrero</li> 
+                        <li>Marce Darritchon</li> 
+                        <li>Valentin Bourse</li> 
+                        <li>Felipe Rugolo</li> 
+                        <li>Ignacio Machera</li> 
+                        <li>Marcos Mortstedt</li> 
+                        <li>Guadalupe Lopez Martin</li> 
+                        <li>Ana Berri</li> 
+                        <li>Pilar Fernandez Iannello</li> 
+                        <li>Belisario Monopoli</li> 
+                        <li>Ignacio Japas</li> 
+                        <li>Pepe Gonzalez</li> 
+                        <li>Agustin Camerlinckx</li> 
+                        <li>Sofía Elewaut</li> 
+                        <li>Joaquín González Benegas</li> 
+                        <li>Josefina Lombardo</li> 
+                        <li>Candelaria Muzio</li> 
+                        <li>Esteban Sciandro</li> 
+                        <li>Helena Mendez de la Torre</li> 
+                        <li>Mariana Espinal</li> 
+                        <li>Felipe Zampella</li> 
+                        <li>Fermin Zampella</li> 
+                        <li>justo ckx</li> 
+                        <li>Rosas Leonardo</li> 
+                        <li>Eugenia Besozzi</li> 
+                        <li>Santiago Rosas</li> 
+                        <li>Quin mendez</li> 
+                    </ul> 
+                </div> 
+
+                <!-- EQUIPO 4 - ROJO --> 
+                <div class="bg-slate-950 rounded-3xl p-6 sm:p-8 border-2 border-red-500 shadow-xl flex flex-col"> 
+                    <div class="flex items-center justify-between border-b border-red-500/40 pb-4 mb-5"> 
+                        <div class="flex items-center space-x-3">
+                            <span class="w-4 h-4 rounded-full bg-red-500 inline-block"></span>
+                            <h3 class="text-2xl font-black text-red-400 uppercase">Equipo 4 • Rojo</h3> 
+                        </div>
+                        <span class="text-xs font-bold bg-red-500/20 text-red-200 border border-red-400/40 px-3 py-1 rounded-full">63 integrantes</span> 
+                    </div> 
+
+                    <!-- Capitanes arriba de todo --> 
+                    <div class="bg-red-950/50 border border-red-400/50 rounded-2xl p-4 mb-6"> 
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-red-300 mb-3 flex items-center space-x-2"> 
+                            <i class="fa-solid fa-crown text-yellow-400"></i> 
+                            <span>Capitanes del Equipo</span> 
+                        </div> 
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"> 
+                            <div class="bg-yellow-400/20 border border-yellow-400/60 rounded-xl p-3"> 
+                                <span class="block text-[11px] uppercase font-bold text-yellow-300">Capitana</span> 
+                                <span class="font-extrabold text-white text-sm">Amparo Perez del Cerro</span> 
+                            </div> 
+                            <div class="bg-red-600/25 border border-red-400/60 rounded-xl p-3"> 
+                                <span class="block text-[11px] uppercase font-bold text-red-300">Capitán</span> 
+                                <span class="font-extrabold text-white text-sm">Toribio Perez del Cerro</span> 
+                            </div> 
+                        </div> 
+                    </div> 
+
+                    <!-- Integrantes --> 
+                    <div class="text-xs font-bold uppercase tracking-wider text-red-300/80 mb-3">Integrantes</div> 
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 text-sm text-slate-200"> 
+                        <li>Javier Avalos</li> 
+                        <li>Maria Montserrat Avalos</li> 
+                        <li>Iñaki Avalos</li> 
+                        <li>Maria Teresa Avalos</li> 
+                        <li>Miguel Avalos</li> 
+                        <li>Josefina Alfageme</li> 
+                        <li>Lola Mohapp</li> 
+                        <li>Catalina Mohapp</li> 
+                        <li>Emma Yermoli</li> 
+                        <li>Olivia Yermoli</li> 
+                        <li>Francisco Bodini</li> 
+                        <li>Sol Bodini</li> 
+                        <li>Carlos Bodini</li> 
+                        <li>Cecilia Grob</li> 
+                        <li>Tomás Bodini</li> 
+                        <li>Catalina Gargiulo</li> 
+                        <li>Santiago Gargiulo</li> 
+                        <li>Leandro Gargiulo</li> 
+                        <li>Agustina Mourguy</li> 
+                        <li>Santiago Nicolás Rial</li> 
+                        <li>Sofía Rial</li> 
+                        <li>Guillermina Proverbio</li> 
+                        <li>Santiago Rial</li> 
+                        <li>Juanita Acal</li> 
+                        <li>Pedro Acal</li> 
+                        <li>Francisco Acal</li> 
+                        <li>Mateo Camerlinckx</li> 
+                        <li>Felipe Camerlinckx</li> 
+                        <li class="font-bold text-yellow-300">Amparo Perez del Cerro (Capitana)</li> 
+                        <li class="font-bold text-red-300">Toribio Perez del Cerro (Capitán)</li> 
+                        <li>Pilar Lucero Funes</li> 
+                        <li>Alfonso Lucero Funes</li> 
+                        <li>Bernarsita Moreira</li> 
+                        <li>Elena Moreira</li> 
+                        <li>Salvador Bonomi</li> 
+                        <li>Catalina María Bonomi</li> 
+                        <li>Rosario Vitali</li> 
+                        <li>Trinidad Moreno</li> 
+                        <li>Florencia Parareda</li> 
+                        <li>Juan Cruz Corso</li> 
+                        <li>Ramon Debernardi</li> 
+                        <li>Pilar Rosas</li> 
+                        <li>Ignacio Pereyra Guillot</li> 
+                        <li>Francisco Basombrío</li> 
+                        <li>Martín Manzione</li> 
+                        <li>Ezequiel Guillot</li> 
+                        <li>Marcelo Toledo</li> 
+                        <li>Catalina Piñeyro</li> 
+                        <li>Catalina Maffioli</li> 
+                        <li>Florencia Maffioli</li> 
+                        <li>Ana Campi</li> 
+                        <li>Juan Bautista Goyenechea</li> 
+                        <li>Javier Lorenzo</li> 
+                        <li>Camille</li> 
+                        <li>Trinidad Roberts</li> 
+                        <li>Guillermina Ohrnialian</li> 
+                        <li>Tomas Sanguinetti</li> 
+                        <li>Rafael Pan Peralta</li> 
+                        <li>Joaquín Acal</li> 
+                        <li>Jerónimo José Larcade</li> 
+                        <li>Tomas Luna</li> 
+                        <li>Felicitas PDC</li> 
+                        <li>Lucia Robles</li> 
+                    </ul> 
                 </div> 
             </div> 
         </div> 
     </section> 
 
     <!-- 5. Entradas y Precios --> 
-    <section id="entradas" class="py-20 bg-slate-900 px-4"> 
+    <section id="entradas" class="py-20 bg-slate-950 px-4"> 
         <div class="max-w-7xl mx-auto"> 
             <div class="text-center max-w-3xl mx-auto mb-16"> 
                 <span class="text-yellow-400 text-sm font-bold uppercase tracking-widest block mb-2">Valores y accesos</span> 
@@ -239,7 +648,7 @@
             </div> 
             <div class="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto"> 
                 <!-- Card 1: Entrada General --> 
-                <div class="bg-slate-950 rounded-2xl p-8 border border-slate-800 shadow-xl flex flex-col justify-between"> 
+                <div class="bg-slate-900 rounded-2xl p-8 border border-slate-800 shadow-xl flex flex-col justify-between"> 
                     <div> 
                         <div class="w-12 h-12 bg-yellow-400/10 rounded-xl flex items-center justify-center text-yellow-400 text-xl mb-6"> 
                             <i class="fa-solid fa-ticket"></i> 
@@ -275,7 +684,7 @@
     </section> 
 
     <!-- 6. Los Juegos & 7. El Partido del Día --> 
-    <section id="juegos" class="py-20 bg-slate-950 px-4"> 
+    <section id="juegos" class="py-20 bg-slate-900 px-4"> 
         <div class="max-w-7xl mx-auto"> 
             <div class="text-center max-w-3xl mx-auto mb-16"> 
                 <span class="text-yellow-400 text-sm font-bold uppercase tracking-widest block mb-2">Diversión y Competencia</span> 
@@ -283,31 +692,31 @@
                 <div class="w-20 h-1.5 bg-yellow-400 mx-auto mt-4 rounded-full"></div> 
             </div> 
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16"> 
-                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800"> 
+                <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800"> 
                     <div class="text-yellow-400 text-3xl mb-4"><i class="fa-solid fa-futbol"></i></div> 
                     <h3 class="text-lg font-bold text-white mb-2">Penales de Fútbol</h3> 
                     <p class="text-slate-400 text-sm">Campeonato por equipos con máxima emoción frente al arco.</p> 
                 </div> 
-                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800"> 
+                <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800"> 
                     <div class="text-yellow-400 text-3xl mb-4"><i class="fa-solid fa-brain"></i></div> 
                     <h3 class="text-lg font-bold text-white mb-2">Trivia del Club</h3> 
                     <p class="text-slate-400 text-sm">Preguntas desafiantes sobre la historia y vivencias del CRBV.</p> 
                 </div> 
-                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800"> 
+                <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800"> 
                     <div class="text-yellow-400 text-3xl mb-4"><i class="fa-solid fa-bullseye"></i></div> 
                     <h3 class="text-lg font-bold text-white mb-2">Torneo de Drop</h3> 
                     <p class="text-slate-400 text-sm">Precisión absoluta con la pelota ovalada a los palos.</p> 
                 </div> 
-                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800"> 
+                <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800"> 
                     <div class="text-yellow-400 text-3xl mb-4"><i class="fa-solid fa-sack-xmark"></i></div> 
                     <h3 class="text-lg font-bold text-white mb-2">Carrera de Bolsa</h3> 
                     <p class="text-slate-400 text-sm">Un clásico indiscutido para todas las edades y risas aseguradas.</p> 
                 </div> 
             </div> 
-            <div class="text-center bg-slate-900/60 p-6 rounded-2xl border border-slate-800 max-w-3xl mx-auto mb-20 text-slate-300 text-sm"> 
+            <div class="text-center bg-slate-950/60 p-6 rounded-2xl border border-slate-800 max-w-3xl mx-auto mb-20 text-slate-300 text-sm"> 
                 <span class="font-bold text-yellow-400">Y muchas sorpresas más:</span> Tirar de la soga, postas, slalom con palo de hockey, lanzamiento de line y búsqueda del tesoro. 
             </div> 
-            <div class="bg-gradient-to-r from-crbvBlue to-slate-900 border-2 border-yellow-400/40 rounded-3xl p-8 sm:p-12 shadow-2xl max-w-4xl mx-auto relative overflow-hidden"> 
+            <div class="bg-gradient-to-r from-crbvBlue to-slate-950 border-2 border-yellow-400/40 rounded-3xl p-8 sm:p-12 shadow-2xl max-w-4xl mx-auto relative overflow-hidden"> 
                 <div class="absolute -right-20 -top-20 w-64 h-64 bg-yellow-400/10 rounded-full blur-3xl pointer-events-none"></div> 
                 <div class="text-center mb-8"> 
                     <span class="bg-yellow-400 text-crbvBlue text-xs font-black uppercase px-4 py-1.5 rounded-full">Al Mediodía (12:50 a 13:20 hs)</span> 
@@ -330,7 +739,7 @@
     </section> 
 
     <!-- 8. Cronograma Tentativo --> 
-    <section id="cronograma" class="py-20 bg-slate-900 px-4"> 
+    <section id="cronograma" class="py-20 bg-slate-950 px-4"> 
         <div class="max-w-5xl mx-auto"> 
             <div class="text-center max-w-3xl mx-auto mb-16"> 
                 <span class="text-yellow-400 text-sm font-bold uppercase tracking-widest block mb-2">Agenda de la jornada</span> 
@@ -338,7 +747,7 @@
                 <div class="w-20 h-1.5 bg-yellow-400 mx-auto mt-4 rounded-full"></div> 
             </div> 
             <div class="space-y-6"> 
-                <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
                     <div class="flex items-center space-x-4"> 
                         <div class="bg-yellow-400 text-crbvBlue font-black px-4 py-2 rounded-xl text-lg">10:00 hs</div> 
                         <div> 
@@ -346,9 +755,9 @@
                             <p class="text-slate-400 text-sm">Asignación de colores y equipos para todos los participantes.</p> 
                         </div> 
                     </div> 
-                    <span class="text-xs uppercase tracking-wider bg-slate-900 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Inicio</span> 
+                    <span class="text-xs uppercase tracking-wider bg-slate-950 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Inicio</span> 
                 </div> 
-                <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
                     <div class="flex items-center space-x-4"> 
                         <div class="bg-yellow-400 text-crbvBlue font-black px-4 py-2 rounded-xl text-lg">11:00 hs</div> 
                         <div> 
@@ -356,7 +765,7 @@
                             <p class="text-slate-400 text-sm">Arrancan las pruebas y competencias por equipos en todo el club.</p> 
                         </div> 
                     </div> 
-                    <span class="text-xs uppercase tracking-wider bg-slate-900 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Competencia</span> 
+                    <span class="text-xs uppercase tracking-wider bg-slate-950 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Competencia</span> 
                 </div> 
                 <div class="bg-crbvBlue p-6 rounded-2xl border border-yellow-500/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-lg"> 
                     <div class="flex items-center space-x-4"> 
@@ -368,7 +777,7 @@
                     </div> 
                     <span class="text-xs uppercase tracking-wider bg-yellow-400 text-crbvBlue font-bold px-3 py-1 rounded-full">Destacado</span> 
                 </div> 
-                <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
                     <div class="flex items-center space-x-4"> 
                         <div class="bg-yellow-400 text-crbvBlue font-black px-4 py-2 rounded-xl text-lg">13:20 hs</div> 
                         <div> 
@@ -376,9 +785,9 @@
                             <p class="text-slate-400 text-sm">Todo el club reunido compartiendo la mesa y buena comida.</p> 
                         </div> 
                     </div> 
-                    <span class="text-xs uppercase tracking-wider bg-slate-900 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Descanso</span> 
+                    <span class="text-xs uppercase tracking-wider bg-slate-950 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Descanso</span> 
                 </div> 
-                <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
                     <div class="flex items-center space-x-4"> 
                         <div class="bg-yellow-400 text-crbvBlue font-black px-4 py-2 rounded-xl text-lg">14:00 hs</div> 
                         <div> 
@@ -386,9 +795,9 @@
                             <p class="text-slate-400 text-sm">Últimos puntos y definiciones de los campeonatos.</p> 
                         </div> 
                     </div> 
-                    <span class="text-xs uppercase tracking-wider bg-slate-900 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Competencia</span> 
+                    <span class="text-xs uppercase tracking-wider bg-slate-950 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Competencia</span> 
                 </div> 
-                <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
+                <div class="bg-slate-900 p-6 rounded-2xl border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"> 
                     <div class="flex items-center space-x-4"> 
                         <div class="bg-yellow-400 text-crbvBlue font-black px-4 py-2 rounded-xl text-lg">15:30 hs</div> 
                         <div> 
@@ -396,7 +805,7 @@
                             <p class="text-slate-400 text-sm">Coronación del equipo campeón y cierre de la jornada (15:00 a 16:00 h).</p> 
                         </div> 
                     </div> 
-                    <span class="text-xs uppercase tracking-wider bg-slate-900 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Final</span> 
+                    <span class="text-xs uppercase tracking-wider bg-slate-950 text-slate-400 px-3 py-1 rounded-full border border-slate-800">Final</span> 
                 </div> 
             </div> 
         </div> 
@@ -410,7 +819,9 @@
                 <span>Formulario Oficial</span> 
             </span> 
             <h2 class="text-4xl sm:text-6xl font-black text-white uppercase">Sumate con tu familia</h2> 
-            <p class="text-slate-300 text-lg"> Completá tus datos acá abajo para registrarte en las Olimpiadas CRBV. ¡Te esperamos el sábado 12 de diciembre! </p> 
+            <p class="text-slate-300 text-lg font-semibold"> 
+                Si todavía no te anotaste, todavía podés hacerlo. ¡Te esperamos el sábado 12 de diciembre! 
+            </p> 
             
             <!-- Google Form Embedded Container --> 
             <div class="bg-slate-950 p-4 sm:p-8 rounded-3xl border border-slate-800 shadow-2xl flex flex-col items-center overflow-hidden space-y-6"> 
